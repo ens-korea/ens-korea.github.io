@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Privacy Policy for Korea Pick by ENS Korea. Learn what data we collect, how we use it, and your rights.">
+<meta name="robots" content="index, follow">
+<title>Privacy Policy · Korea Pick | ENS Korea</title>
+<style>
+  :root {
+    --accent: #1A1A1A;
+    --accent-dark: #0D0D0D;
+    --accent-light: #F5F5F7;
+    --gray-900: #111827;
+    --gray-700: #374151;
+    --gray-500: #6B7280;
+    --gray-300: #D1D5DB;
+    --gray-200: #E5E7EB;
+    --gray-50: #F9FAFB;
+    --white: #FFFFFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", Roboto, sans-serif;
+    color: var(--gray-900);
+    background: var(--gray-50);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  header {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+    color: var(--white);
+    padding: 48px 0 40px;
+    text-align: center;
+  }
+  .icon { font-size: 56px; line-height: 1; margin-bottom: 12px; }
+  header h1 { font-size: 28px; font-weight: 700; margin-bottom: 6px; }
+  header p { font-size: 16px; opacity: 0.9; }
+  .brand { font-size: 13px; opacity: 0.75; margin-top: 8px; letter-spacing: 0.5px; }
+  .lang-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 24px 0 8px;
+  }
+  .lang-toggle button {
+    padding: 8px 18px;
+    border: 1.5px solid var(--gray-200);
+    background: var(--white);
+    color: var(--gray-700);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+    font-family: inherit;
+  }
+  .lang-toggle button.active {
+    background: var(--accent);
+    color: var(--white);
+    border-color: var(--accent);
+  }
+  .lang-toggle button:hover:not(.active) { border-color: var(--accent); color: var(--accent); }
+  .doc {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 32px 28px;
+    margin: 16px 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .doc h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 28px 0 12px;
+    color: var(--accent-dark);
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent-light);
+  }
+  .doc h2:first-child { margin-top: 0; }
+  .doc h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 20px 0 8px;
+    color: var(--gray-900);
+  }
+  .doc p { color: var(--gray-700); margin-bottom: 12px; }
+  .doc ul { margin: 8px 0 16px 20px; color: var(--gray-700); }
+  .doc ul li { margin-bottom: 6px; }
+  .doc strong { color: var(--gray-900); }
+  .doc a { color: var(--accent); }
+  .doc a:hover { text-decoration: underline; }
+  .effective {
+    display: inline-block;
+    padding: 6px 14px;
+    background: var(--accent-light);
+    color: var(--accent-dark);
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .note {
+    background: var(--accent-light);
+    border-left: 4px solid var(--accent);
+    padding: 14px 18px;
+    margin: 16px 0;
+    border-radius: 4px;
+    font-size: 15px;
+    color: var(--gray-700);
+  }
+  .toc {
+    background: var(--gray-50);
+    border: 1px solid var(--gray-200);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0 24px;
+  }
+  .toc-title { font-size: 13px; font-weight: 700; color: var(--gray-500); letter-spacing: 0.5px; margin-bottom: 8px; }
+  .toc ol { margin-left: 18px; font-size: 14px; }
+  .toc ol li { margin-bottom: 4px; color: var(--gray-700); }
+  .toc a { color: var(--accent); text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+  .contact-card {
+    background: var(--accent-light);
+    border: 1.5px solid var(--accent);
+    border-radius: 12px;
+    padding: 22px;
+    margin: 16px 0;
+    text-align: center;
+  }
+  .contact-card .label { font-size: 13px; color: var(--accent-dark); font-weight: 600; letter-spacing: 0.5px; margin-bottom: 8px; }
+  .contact-card a.email {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+    padding: 6px 0;
+  }
+  .contact-card a.email:hover { text-decoration: underline; }
+  .back-link {
+    display: inline-block;
+    margin: 8px 0 16px;
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .back-link:hover { text-decoration: underline; }
+  footer {
+    text-align: center;
+    padding: 32px 20px 40px;
+    color: var(--gray-500);
+    font-size: 13px;
+  }
+  footer p { margin-bottom: 6px; }
+  .lang-section { display: none; }
+  .lang-section.active { display: block; }
+  @media (max-width: 480px) {
+    header { padding: 36px 0 32px; }
+    .icon { font-size: 48px; }
+    header h1 { font-size: 22px; }
+    .doc { padding: 24px 20px; margin: 12px 0; }
+    .doc h2 { font-size: 19px; }
+    .doc h3 { font-size: 16px; }
+    .contact-card a.email { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="icon" aria-hidden="true">🗺️</div>
+    <h1>Privacy Policy</h1>
+    <p>Korea Pick 개인정보처리방침</p>
+    <div class="brand">ENS Korea · Korea Pick</div>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="lang-toggle" role="tablist" aria-label="Language selector">
+    <button class="active" data-lang="en" role="tab" aria-selected="true">English</button>
+    <button data-lang="ko" role="tab" aria-selected="false">한국어</button>
+  </div>
+
+  <!-- ENGLISH -->
+  <div class="lang-section active" data-lang="en">
+
+    <a class="back-link" href="contact.html">← Back to Support</a>
+
+    <div class="doc">
+      <span class="effective">Effective: 2026-05-24</span>
+
+      <p>This Privacy Policy explains how ENS Korea ("we", "us", "our") handles personal data in connection with the mobile app <strong>Korea Pick</strong> (Bundle ID: <code>com.enskorea.koreapick</code>) on Google Play and the Apple App Store. Korea Pick helps visitors to Korea save and share place collections. Most of your data stays on your device; data is sent to our servers only when you choose to publish a collection or upload a photo.</p>
+
+      <div class="toc">
+        <div class="toc-title">CONTENTS</div>
+        <ol>
+          <li><a href="#en-1">Who we are</a></li>
+          <li><a href="#en-2">What data we collect</a></li>
+          <li><a href="#en-3">How we use your data</a></li>
+          <li><a href="#en-4">Legal basis (GDPR)</a></li>
+          <li><a href="#en-5">Third-party services</a></li>
+          <li><a href="#en-6">International transfers</a></li>
+          <li><a href="#en-7">Data retention</a></li>
+          <li><a href="#en-8">Your rights</a></li>
+          <li><a href="#en-9">Children's privacy</a></li>
+          <li><a href="#en-10">Security</a></li>
+          <li><a href="#en-11">Future features</a></li>
+          <li><a href="#en-12">Changes to this policy</a></li>
+          <li><a href="#en-13">Contact</a></li>
+        </ol>
+      </div>
+
+      <h2 id="en-1">1. Who we are</h2>
+      <p>Korea Pick is operated by ENS Korea, an indie development team based in the Republic of Korea. We are the data controller for the personal data described in this policy.</p>
+      <p>Contact: <a href="mailto:sugar729729@gmail.com">sugar729729@gmail.com</a></p>
+
+      <h2 id="en-2">2. What data we collect</h2>
+
+      <h3>2.1 Stored only on your device (not transmitted to us)</h3>
+      <ul>
+        <li><strong>Local collections</strong> — places and notes you keep private on your device</li>
+        <li><strong>App settings</strong> — UI language preference</li>
+        <li><strong>Anonymous device ID</strong> — a random identifier used as your author ID and recovery code (stored in AsyncStorage)</li>
+        <li><strong>Display nickname</strong> — the name shown when you publish (default: "Traveler")</li>
+      </ul>
+      <p>We do not operate a traditional login account. Your device ID is not a password, but anyone who knows it can restore that identity on another device using the in-app recovery feature.</p>
+
+      <h3>2.2 Data you choose to send to our servers</h3>
+      <p>When you <strong>publish a collection</strong> to the Discover feed, we store on Cloudflare (Workers, D1 database, and R2 object storage):</p>
+      <ul>
+        <li>Your device ID (<code>author_id</code>) and nickname (<code>author_name</code>)</li>
+        <li>Collection title, description, category, region, and curation tags</li>
+        <li>Place details: name, notes, address, phone, map links, coordinates (latitude/longitude), category, source URL, and photo URLs</li>
+        <li>Publication and update timestamps</li>
+      </ul>
+      <p>Published collections are visible to other app users unless hidden by moderation.</p>
+
+      <h3>2.3 Photos you upload</h3>
+      <p>If you add a photo to a place, the app compresses it on your device and uploads it to our server. We store the image in Cloudflare R2 and save a public URL linked to that place. Do not upload photos containing faces or personal information you do not wish to share.</p>
+
+      <h3>2.4 Device permissions (used only when you trigger the feature)</h3>
+      <ul>
+        <li><strong>Location (while in use)</strong> — to show nearby places and your position on the map</li>
+        <li><strong>Camera</strong> — to scan menus and take photos for collections</li>
+        <li><strong>Photo library</strong> — to pick images for collections; save screenshots for offline use</li>
+      </ul>
+      <p>We do not collect location in the background or track your movement over time.</p>
+
+      <h3>2.5 Reports and moderation</h3>
+      <p>If you report a public collection, we store the collection ID, an optional reason, and a timestamp. We use this to review content and may hide collections that violate our policies.</p>
+
+      <h3>2.6 What we do not collect</h3>
+      <ul>
+        <li>We do not require email, phone number, or social login to use the app</li>
+        <li>We do not collect your contacts, calendar, or microphone audio</li>
+        <li>We do not sell your personal data to third parties</li>
+      </ul>
+
+      <h2 id="en-3">3. How we use your data</h2>
+      <ul>
+        <li>Provide core app features: local collections, maps, place search, and publishing</li>
+        <li>Display public collections in Discover, detail views, and the map</li>
+        <li>Identify the author of published content (device ID + nickname)</li>
+        <li>Let you restore your author identity on a new device via recovery code</li>
+        <li>Review reports and enforce content policies</li>
+        <li>Improve reliability and fix errors</li>
+      </ul>
+
+      <h2 id="en-4">4. Legal basis (GDPR)</h2>
+      <p>If you are in the EEA, UK, or Switzerland:</p>
+      <ul>
+        <li><strong>Consent</strong> — location, camera, and photo library access (via system permission dialogs); publishing user-generated content</li>
+        <li><strong>Contract / service delivery</strong> — processing needed to provide features you request (e.g., publishing a collection)</li>
+        <li><strong>Legitimate interest</strong> — moderation, abuse prevention, and keeping the service secure</li>
+      </ul>
+
+      <h2 id="en-5">5. Third-party services</h2>
+      <ul>
+        <li><strong>Cloudflare</strong> (Workers, D1, R2) — hosts published collections and uploaded photos. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Privacy Policy</a></li>
+        <li><strong>Kakao Local Search API</strong> — when configured, the app sends place name queries from your device to Kakao to resolve coordinates. <a href="https://www.kakaocorp.com/page/privacy" target="_blank" rel="noopener">Kakao Privacy</a></li>
+        <li><strong>Google Maps</strong> — opening external map links (handled by Google when you leave the app)</li>
+        <li><strong>Apple App Store / Google Play</strong> — if you purchase Korea Pick Pass in the future, payment is processed entirely by Apple or Google; we do not receive or store your card details</li>
+      </ul>
+
+      <h2 id="en-6">6. International transfers</h2>
+      <p>Our backend runs on Cloudflare's global network. Data you publish may be processed in countries outside your residence, including the United States. Cloudflare uses appropriate safeguards as described in its privacy policy.</p>
+
+      <h2 id="en-7">7. Data retention</h2>
+      <ul>
+        <li><strong>On-device data</strong> — until you uninstall the app or clear app data</li>
+        <li><strong>Published collections and photos</strong> — until you delete them in the app (author-only) or we remove them for policy violations</li>
+        <li><strong>Reports</strong> — retained as long as needed for moderation, then archived or deleted</li>
+      </ul>
+
+      <h2 id="en-8">8. Your rights</h2>
+      <p>Depending on your location, you may have the right to access, correct, delete, or restrict processing of your personal data, and to lodge a complaint with a supervisory authority.</p>
+      <p>For data stored only on your device, uninstalling the app or clearing app data deletes it. For published content, delete your collection in the app or email us at <a href="mailto:sugar729729@gmail.com">sugar729729@gmail.com</a> with your device ID and the collection title. We will respond within 30 days.</p>
+      <p>Korea residents may contact the Personal Information Protection Commission (<a href="https://www.privacy.go.kr" target="_blank" rel="noopener">privacy.go.kr</a>, dial 182 without area code).</p>
+
+      <h2 id="en-9">9. Children's privacy</h2>
+      <p>Korea Pick is not directed at children under 13 (or under 16 in the EEA). We do not knowingly collect personal data from children. If you believe a child has published content, contact us and we will take appropriate action.</p>
+
+      <h2 id="en-10">10. Security</h2>
+      <p>Communication with our servers uses HTTPS. Author-only actions (delete, hide) require your device ID. No method of transmission or storage is 100% secure, but we follow industry-standard practices.</p>
+
+      <h2 id="en-11">11. Future features</h2>
+      <div class="note">
+        We may add advertising (e.g., Google AdMob) or expanded Pass subscription features in future updates. When we do, we will update this Privacy Policy and, where required, show in-app consent dialogs before collecting additional data.
+      </div>
+
+      <h2 id="en-12">12. Changes to this policy</h2>
+      <p>We may update this Privacy Policy from time to time. The "Effective" date at the top will be updated. For material changes, we will provide notice in the app or on this page.</p>
+
+      <h2 id="en-13">13. Contact</h2>
+      <div class="contact-card">
+        <div class="label">DATA PROTECTION CONTACT</div>
+        <a class="email" href="mailto:sugar729729@gmail.com">sugar729729@gmail.com</a>
+      </div>
+      <p>See also our <a href="terms.html">Terms of Service</a>.</p>
+    </div>
+  </div>
+
+  <!-- KOREAN -->
+  <div class="lang-section" data-lang="ko">
+
+    <a class="back-link" href="contact.html">← 고객지원으로 돌아가기</a>
+
+    <div class="doc">
+      <span class="effective">시행일: 2026-05-24</span>
+
+      <p>본 개인정보처리방침은 ENS Korea("당사", "저희")가 모바일 앱 <strong>Korea Pick</strong>(Bundle ID: <code>com.enskorea.koreapick</code>, Google Play / Apple App Store 배포)과 관련하여 개인정보를 어떻게 처리하는지 설명합니다. Korea Pick은 한국 방문자가 장소 컬렉션을 저장·공유하는 여행 앱입니다. 대부분의 정보는 기기에만 저장되며, 컬렉션을 공개하거나 사진을 업로드할 때만 서버로 전송됩니다.</p>
+
+      <div class="toc">
+        <div class="toc-title">목차</div>
+        <ol>
+          <li><a href="#ko-1">사업자 정보</a></li>
+          <li><a href="#ko-2">수집하는 정보</a></li>
+          <li><a href="#ko-3">이용 목적</a></li>
+          <li><a href="#ko-4">처리의 법적 근거 (GDPR)</a></li>
+          <li><a href="#ko-5">제3자 서비스</a></li>
+          <li><a href="#ko-6">국외 이전</a></li>
+          <li><a href="#ko-7">보유 기간</a></li>
+          <li><a href="#ko-8">이용자의 권리</a></li>
+          <li><a href="#ko-9">아동의 개인정보</a></li>
+          <li><a href="#ko-10">보안</a></li>
+          <li><a href="#ko-11">향후 기능</a></li>
+          <li><a href="#ko-12">방침의 변경</a></li>
+          <li><a href="#ko-13">연락처</a></li>
+        </ol>
+      </div>
+
+      <h2 id="ko-1">1. 사업자 정보</h2>
+      <p>Korea Pick은 대한민국에 기반을 둔 인디 개발팀 ENS Korea가 운영합니다. 본 방침에 기재된 개인정보의 처리자(개인정보 보호책임자 역할 포함)는 ENS Korea입니다.</p>
+      <p>연락처: <a href="mailto:sugar729729@gmail.com">sugar729729@gmail.com</a></p>
+
+      <h2 id="ko-2">2. 수집하는 정보</h2>
+
+      <h3>2.1 사용자 기기 내에만 저장되는 정보 (당사로 전송되지 않음)</h3>
+      <ul>
+        <li><strong>로컬 컬렉션</strong> — 기기에만 보관하는 장소·메모</li>
+        <li><strong>앱 설정</strong> — UI 언어</li>
+        <li><strong>익명 기기 ID</strong> — 작성자 식별·복구 코드용 무작위 ID (AsyncStorage 저장)</li>
+        <li><strong>닉네임</strong> — 공개 시 표시되는 이름 (기본값: Traveler)</li>
+      </ul>
+      <p>전통적인 회원가입·로그인은 없습니다. 기기 ID는 비밀번호가 아니며, 해당 코드를 아는 사람은 앱 내 복구 기능으로 동일 신원을 다른 기기에서 복원할 수 있습니다.</p>
+
+      <h3>2.2 사용자가 서버로 보내기로 선택한 정보</h3>
+      <p><strong>컬렉션을 Discover에 공개</strong>하면 Cloudflare(Workers, D1, R2)에 다음을 저장합니다.</p>
+      <ul>
+        <li>기기 ID(<code>author_id</code>) 및 닉네임(<code>author_name</code>)</li>
+        <li>컬렉션 제목, 설명, 카테고리, 지역, 큐레이션 태그</li>
+        <li>장소 정보: 이름, 메모, 주소, 전화, 지도 링크, 좌표(위·경도), 카테고리, 출처 URL, 사진 URL</li>
+        <li>게시·수정 시각</li>
+      </ul>
+      <p>공개된 컬렉션은 모더레이션으로 숨기지 않는 한 다른 사용자에게 노출됩니다.</p>
+
+      <h3>2.3 업로드한 사진</h3>
+      <p>장소에 사진을 추가하면 기기에서 압축 후 서버로 업로드합니다. Cloudflare R2에 저장하고 해당 장소에 공개 URL을 연결합니다. 공유하고 싶지 않은 얼굴·개인정보가 포함된 사진은 업로드하지 마세요.</p>
+
+      <h3>2.4 기기 권한 (해당 기능 사용 시에만)</h3>
+      <ul>
+        <li><strong>위치(사용 중)</strong> — 근처 장소·지도 표시</li>
+        <li><strong>카메라</strong> — 메뉴 스캔, 사진 촬영</li>
+        <li><strong>사진 라이브러리</strong> — 컬렉션 사진 선택, 오프라인용 스크린샷 저장</li>
+      </ul>
+      <p>백그라운드 위치 추적은 하지 않습니다.</p>
+
+      <h3>2.5 신고 및 모더레이션</h3>
+      <p>공개 컬렉션을 신고하면 컬렉션 ID, 선택적 사유, 시각을 저장합니다. 검토 후 정책 위반 시 숨김 처리할 수 있습니다.</p>
+
+      <h3>2.6 수집하지 않는 정보</h3>
+      <ul>
+        <li>이메일, 전화번호, 소셜 로그인을 요구하지 않습니다</li>
+        <li>연락처, 캘린더, 마이크 음성을 수집하지 않습니다</li>
+        <li>개인정보를 제3자에게 판매하지 않습니다</li>
+      </ul>
+
+      <h2 id="ko-3">3. 이용 목적</h2>
+      <ul>
+        <li>로컬 컬렉션, 지도, 장소 검색, 공개 등 핵심 기능 제공</li>
+        <li>Discover·상세·지도에 공개 컬렉션 표시</li>
+        <li>공개 콘텐츠 작성자 식별(기기 ID + 닉네임)</li>
+        <li>복구 코드로 새 기기에서 작성자 신원 복원</li>
+        <li>신고 검토 및 콘텐츠 정책 집행</li>
+        <li>서비스 안정성 개선 및 오류 수정</li>
+      </ul>
+
+      <h2 id="ko-4">4. 처리의 법적 근거 (GDPR)</h2>
+      <p>EEA, 영국, 스위스 거주자에게는 다음이 적용됩니다.</p>
+      <ul>
+        <li><strong>동의</strong> — 위치·카메라·사진 권한(시스템 대화상자), UGC 공개</li>
+        <li><strong>계약/서비스 이행</strong> — 사용자가 요청한 기능(예: 컬렉션 공개) 제공에 필요한 처리</li>
+        <li><strong>정당한 이익</strong> — 모더레이션, 부정 이용 방지, 보안</li>
+      </ul>
+
+      <h2 id="ko-5">5. 제3자 서비스</h2>
+      <ul>
+        <li><strong>Cloudflare</strong> (Workers, D1, R2) — 공개 컬렉션·사진 호스팅. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">개인정보처리방침</a></li>
+        <li><strong>카카오 로컬 검색 API</strong> — 설정 시 기기에서 장소명 질의를 카카오로 전송해 좌표 확인. <a href="https://www.kakaocorp.com/page/privacy" target="_blank" rel="noopener">카카오 개인정보</a></li>
+        <li><strong>Google Maps</strong> — 외부 지도 링크 열기(앱 밖에서 Google이 처리)</li>
+        <li><strong>Apple App Store / Google Play</strong> — 향후 Korea Pick Pass 결제 시 Apple/Google이 전액 처리하며, 당사는 카드 정보를 받거나 저장하지 않음</li>
+      </ul>
+
+      <h2 id="ko-6">6. 국외 이전</h2>
+      <p>백엔드는 Cloudflare 글로벌 네트워크에서 운영됩니다. 공개한 데이터는 미국 등 거주 국가 밖에서 처리될 수 있으며, Cloudflare는 자체 방침에 따른 적절한 보호조치를 적용합니다.</p>
+
+      <h2 id="ko-7">7. 보유 기간</h2>
+      <ul>
+        <li><strong>기기 내 데이터</strong> — 앱 삭제 또는 데이터 삭제 시까지</li>
+        <li><strong>공개 컬렉션·사진</strong> — 앱에서 작성자가 삭제하거나, 정책 위반으로 당사가 제거할 때까지</li>
+        <li><strong>신고</strong> — 모더레이션에 필요한 기간 동안 보관 후 삭제 또는 보관 종료</li>
+      </ul>
+
+      <h2 id="ko-8">8. 이용자의 권리</h2>
+      <p>거주 지역에 따라 열람, 정정, 삭제, 처리 제한, 감독 기관 민원 제기 등의 권리가 있을 수 있습니다.</p>
+      <p>기기에만 있는 데이터는 앱 삭제·데이터 삭제로 제거됩니다. 공개 콘텐츠는 앱에서 삭제하거나 <a href="mailto:sugar729729@gmail.com">sugar729729@gmail.com</a>으로 기기 ID와 컬렉션 제목을 보내 요청해 주세요. 30일 이내 답변드립니다.</p>
+      <p>한국 거주자는 개인정보보호위원회(<a href="https://www.privacy.go.kr" target="_blank" rel="noopener">privacy.go.kr</a>, 국번없이 182)에 민원을 제기할 수 있습니다.</p>
+
+      <h2 id="ko-9">9. 아동의 개인정보</h2>
+      <p>Korea Pick은 13세 미만(EEA 16세 미만)을 대상으로 하지 않습니다. 아동의 개인정보를 고의로 수집하지 않습니다. 아동이 콘텐츠를 게시한 사실을 알게 되면 연락 주시면 적절히 조치하겠습니다.</p>
+
+      <h2 id="ko-10">10. 보안</h2>
+      <p>서버 통신은 HTTPS로 암호화됩니다. 작성자 전용 작업(삭제·숨김)에는 기기 ID가 필요합니다. 완벽한 보안은 보장할 수 없으나 업계 표준 관행을 따릅니다.</p>
+
+      <h2 id="ko-11">11. 향후 기능</h2>
+      <div class="note">
+        향후 Google AdMob 등 광고 또는 Korea Pick Pass 구독 기능이 추가될 수 있습니다. 추가 시 본 방침을 업데이트하고, 필요한 경우 앱 내 동의 절차를 제공합니다.
+      </div>
+
+      <h2 id="ko-12">12. 방침의 변경</h2>
+      <p>본 방침은 수시로 갱신될 수 있으며, 변경 시 상단 시행일을 업데이트합니다. 중대한 변경은 앱 또는 본 페이지에서 고지합니다.</p>
+
+      <h2 id="ko-13">13. 연락처</h2>
+      <div class="contact-card">
+        <div class="label">개인정보 보호 문의</div>
+        <a class="email" href="mailto:sugar729729@gmail.com">sugar729729@gmail.com</a>
+      </div>
+      <p><a href="terms.html">이용약관</a>도 함께 확인해 주세요.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="container">
+    <p>ENS Korea — Korea Pick</p>
+    <p>Bundle ID: com.enskorea.koreapick</p>
+    <p>© 2026 ENS Korea. All rights reserved.</p>
+    <p>Last updated: 2026-05-24</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.lang-toggle button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const lang = btn.dataset.lang;
+    document.querySelectorAll('.lang-toggle button').forEach(b => {
+      b.classList.toggle('active', b.dataset.lang === lang);
+      b.setAttribute('aria-selected', b.dataset.lang === lang ? 'true' : 'false');
+    });
+    document.querySelectorAll('.lang-section').forEach(s => {
+      s.classList.toggle('active', s.dataset.lang === lang);
+    });
+    document.documentElement.setAttribute('lang', lang);
+    try { localStorage.setItem('preferredLang', lang); } catch(e) {}
+  });
+});
+try {
+  const saved = localStorage.getItem('preferredLang');
+  if (saved) {
+    const btn = document.querySelector(`.lang-toggle button[data-lang="${saved}"]`);
+    if (btn) btn.click();
+  } else if (navigator.language && navigator.language.startsWith('ko')) {
+    document.querySelector('.lang-toggle button[data-lang="ko"]').click();
+  }
+} catch(e) {}
+</script>
+
+</body>
+</html>
